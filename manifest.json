@@ -1,0 +1,20 @@
+{
+ "schema": "e4_market47_data_manifest_v1",
+ "days": [
+  {
+   "as_of": "2026-12-18",
+   "trade_date": 20261218,
+   "file": "daily/2026-12-18.json",
+   "bytes": 119689,
+   "gz_bytes": 39887,
+   "sha256": "b2f5297853f505b0951de28bb9ad99d5dc002fcfc7cb66051cfa8c77f39ecff0",
+   "caliber_fingerprint": "f827763ec8a65377",
+   "cs_pool": 2576,
+   "market_regime": 2,
+   "published_at": "2026-12-21T08:28:27Z"
+  }
+ ],
+ "latest": "2026-12-18",
+ "updated_at": "2026-12-21T08:28:27Z",
+ "keep_days": 30
+}
