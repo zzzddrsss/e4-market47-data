@@ -65,9 +65,22 @@
    "cs_pool": 2748,
    "market_regime": 2,
    "published_at": "2026-12-24T16:36:42Z"
+  },
+  {
+   "as_of": "2026-12-25",
+   "schema": "e4_market47_v1",
+   "trade_date": 20261225,
+   "file": "daily/2026-12-25.json",
+   "bytes": 116388,
+   "gz_bytes": 41684,
+   "sha256": "cb19e473c613abd40ec90a418af0204188bc37a0bda70c4597a71b824efa52ff",
+   "caliber_fingerprint": "f827763ec8a65377",
+   "cs_pool": 2748,
+   "market_regime": 2,
+   "published_at": "2026-12-25T16:43:03Z"
   }
  ],
- "latest": "2026-12-24",
- "updated_at": "2026-12-24T16:36:42Z",
+ "latest": "2026-12-25",
+ "updated_at": "2026-12-25T16:43:03Z",
  "keep_days": 120
 }
