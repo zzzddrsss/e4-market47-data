@@ -1,9 +1,9 @@
 {
   "schema": "e4_market47_pointer_v1",
-  "as_of": "2026-12-25",
-  "trade_date": 20261225,
-  "file": "2026-12-25.json",
-  "bytes": 116388,
+  "as_of": "2026-12-28",
+  "trade_date": 20261228,
+  "file": "2026-12-28.json",
+  "bytes": 116504,
   "caliber_fingerprint": "f827763ec8a65377",
   "market_regime": 2,
   "cs_pool": 2748
