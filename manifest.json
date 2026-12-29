@@ -87,7 +87,9 @@
    "caliber_fingerprint": "f827763ec8a65377",
    "cs_pool": 2748,
    "market_regime": 2,
-   "published_at": "2026-12-25T16:43:03Z"
+   "published_at": "2026-12-25T16:43:03Z",
+   "archived": true,
+   "archive_path": "e4-market47-data/daily/2026-12-25.json"
   },
   {
    "as_of": "2026-12-28",
