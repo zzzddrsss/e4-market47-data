@@ -133,10 +133,23 @@
    "cs_pool": 2749,
    "market_regime": 2,
    "published_at": "2026-12-30T17:05:50Z"
+  },
+  {
+   "as_of": "2026-12-31",
+   "schema": "e4_market47_v1",
+   "trade_date": 20261231,
+   "file": "daily/2026-12-31.json",
+   "bytes": 117005,
+   "gz_bytes": 43126,
+   "sha256": "0d6fb321ff505b362561ac662414223e15d92787c1144ca3c9b0331ecfbbe2d3",
+   "caliber_fingerprint": "f827763ec8a65377",
+   "cs_pool": 2749,
+   "market_regime": 2,
+   "published_at": "2026-12-31T17:21:10Z"
   }
  ],
- "latest": "2026-12-30",
- "updated_at": "2026-12-30T17:05:50Z",
+ "latest": "2026-12-31",
+ "updated_at": "2026-12-31T17:21:10Z",
  "retention": "permanent",
  "archive_repo": "zzzddrsss/json-data",
  "archive_prefix": "e4-market47-data"
